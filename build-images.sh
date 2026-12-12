@@ -22,8 +22,7 @@ KUTT_VERSION=v3.2.6
 # renovate: datasource=docker packageName=docker.io/library/postgres
 POSTGRES_VERSION=18.7-alpine
 # renovate: datasource=docker packageName=docker.io/library/redis
-REDIS_VERSION=8.8.4-alpine
-
+REDIS_VERSION=8.12.2-alpine
 # Create a new empty container image
 container=$(buildah from scratch)
 
